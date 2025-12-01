@@ -1,0 +1,13 @@
+timestamp,step_name,status,row_count,message
+2025-12-01T17:30:33.914409,bronze_patients,SUCCESS,,
+2025-12-01T17:30:34.129450,bronze_claims,SUCCESS,,
+2025-12-01T17:30:34.347554,bronze_labs,SUCCESS,,
+2025-12-01T17:30:35.531337,silver_patients,SUCCESS,,
+2025-12-01T17:30:35.698004,silver_claims,SUCCESS,,
+2025-12-01T17:30:35.842493,silver_labs,SUCCESS,,
+2025-12-01T17:30:35.953421,DQ_schema_patients,SUCCESS,3,
+2025-12-01T17:30:36.058134,DQ_nulls_patients,SUCCESS,3,
+2025-12-01T17:30:36.252226,DQ_duplicates_patients,SUCCESS,3,
+2025-12-01T17:30:36.390171,gold_dim_patient,SUCCESS,,
+2025-12-01T17:30:36.631194,gold_fact_claims,SUCCESS,,
+2025-12-01T17:30:36.826128,gold_fact_labs,SUCCESS,,
